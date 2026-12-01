@@ -1,0 +1,20 @@
+import { Router } from 'express';
+import { listProjects, getProject, createProject, updateProject, deleteProject, updatePlanning } from '../controllers/projectController.js';
+import { runBlueprint } from '../controllers/blueprintController.js';
+import { getBlueprint } from '../controllers/blueprintReadController.js';
+import { requireAuth } from '../middleware/auth.js';
+import { aiRunLimiter } from '../middleware/rateLimiters.js';
+import { asyncHandler } from '../middleware/asyncHandler.js';
+
+const router = Router();
+router.use(requireAuth);
+router.get('/', asyncHandler(listProjects));
+router.post('/', asyncHandler(createProject));
+router.get('/:id', asyncHandler(getProject));
+router.post('/:id/blueprints/run', aiRunLimiter, asyncHandler(runBlueprint));
+router.get('/:id/blueprints/latest', asyncHandler(getBlueprint));
+router.get('/:id/blueprints/:blueprintId', asyncHandler(getBlueprint));
+router.put('/:id/planning', asyncHandler(updatePlanning));
+router.put('/:id', asyncHandler(updateProject));
+router.delete('/:id', asyncHandler(deleteProject));
+export default router;

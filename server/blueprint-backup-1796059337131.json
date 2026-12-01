@@ -1,0 +1,369 @@
+[
+  {
+    "_id": "6b0ba4c8520c412a40e21414",
+    "studentId": "6b0a664b727fefc67b91932d",
+    "projectId": "6b0a8072d4eea460f5e09507",
+    "projectTitle": "Plant Disease Detection System",
+    "version": 1,
+    "status": "pending",
+    "inputSnapshot": {
+      "academic": {
+        "department": "3",
+        "semester": 3
+      },
+      "project": {
+        "title": "Plant Disease Detection System",
+        "description": "An AI-powered system that detects plant diseases from leaf images using machine learning and helps farmers identify crop health issues.",
+        "problemStatement": "Farmers often struggle to identify plant diseases at an early stage, leading to crop damage and reduced productivity. This project aims to simplify disease identification and support timely action.",
+        "domain": "AI/ML",
+        "preferredTechnologies": [
+          "Node.js",
+          "MongoDB"
+        ],
+        "expectedOutcomes": "The system should accurately identify plant diseases from uploaded leaf images, provide disease information, and suggest possible preventive measures.",
+        "projectType": "team"
+      },
+      "team": {
+        "members": [
+          {
+            "memberId": "owner",
+            "role": "team lead (project owner)",
+            "hoursPerWeek": 0,
+            "skills": [
+              {
+                "name": "React",
+                "level": "Intermediate"
+              },
+              {
+                "name": "C++",
+                "level": "Beginner"
+              }
+            ],
+            "interests": [],
+            "priorExperience": ""
+          }
+        ],
+        "weeklyCapacityHours": 0,
+        "totalWeeks": 0,
+        "totalCapacityHours": 0,
+        "capacityKnown": false,
+        "planningGaps": [
+          "total weeks",
+          "your hours per week",
+          "at least one teammate"
+        ],
+        "skillsKnown": true
+      }
+    },
+    "steps": [
+      {
+        "agent": "feasibility",
+        "status": "completed",
+        "attempts": 2,
+        "invalidOutputs": 1,
+        "startedAt": "2026-11-29T04:06:32.166Z",
+        "completedAt": "2026-11-29T04:06:54.891Z"
+      },
+      {
+        "agent": "scope",
+        "status": "completed",
+        "attempts": 0,
+        "invalidOutputs": 0,
+        "startedAt": "2026-11-29T04:06:54.897Z",
+        "completedAt": "2026-11-29T04:06:54.903Z"
+      },
+      {
+        "agent": "techStack",
+        "status": "pending",
+        "attempts": 0,
+        "invalidOutputs": 0
+      },
+      {
+        "agent": "timeline",
+        "status": "pending",
+        "attempts": 0,
+        "invalidOutputs": 0
+      }
+    ],
+    "outputs": {
+      "feasibility": {
+        "verdict": "too_vague",
+        "feasibilityScore": 30,
+        "summary": "The project outlines a plant disease detection system using machine learning, but lacks critical planning details such as timeline, team capacity, and specific ML frameworks or data sources. Furthermore, the team currently consists of only one member with no declared machine learning skills.",
+        "refinedProblemStatement": "Provisional: An AI-powered system designed to detect plant diseases from leaf images to help farmers identify crop health issues early and take preventive actions.",
+        "reducedMvp": null,
+        "assessment": {
+          "complexityVsSkills": {
+            "rating": "poor_fit",
+            "explanation": "The project requires machine learning expertise for image classification, but the team's declared skills are only in React and C++, with no ML experience."
+          },
+          "dataAvailability": {
+            "rating": "unknown",
+            "explanation": "No data source or dataset has been specified for training or testing the plant disease classification model."
+          },
+          "timeConstraints": {
+            "rating": "insufficient_information",
+            "explanation": "Team capacity is unknown as weekly hours, total weeks, and total capacity hours are zero and planning gaps include total weeks and hours per week."
+          },
+          "technicalFeasibility": {
+            "rating": "low",
+            "explanation": "Without a defined dataset, machine learning framework, or relevant team skills, the technical feasibility cannot be reliably established."
+          }
+        },
+        "strengths": [
+          "Clear application domain and real-world utility for farmers"
+        ],
+        "concerns": [
+          {
+            "area": "skills",
+            "severity": "high",
+            "description": "The team lacks machine learning skills required for an AI-powered image detection project.",
+            "mitigation": "Acquire ML training or recruit a teammate with AI/ML experience."
+          },
+          {
+            "area": "time",
+            "severity": "high",
+            "description": "Total capacity hours and project duration are completely unknown.",
+            "mitigation": "Define the project timeline and team working hours."
+          },
+          {
+            "area": "data",
+            "severity": "medium",
+            "description": "No training or evaluation dataset for plant diseases has been identified.",
+            "mitigation": "Identify a publicly available dataset such as PlantVillage."
+          }
+        ],
+        "suggestedChanges": [],
+        "clarifyingQuestions": [
+          "What is the total duration of the project in weeks and the expected weekly hours for team members?",
+          "Who are the other team members joining this project?",
+          "What specific machine learning libraries or models do you plan to use for image classification?",
+          "Where do you plan to source the leaf image dataset for training and testing?"
+        ]
+      },
+      "scope": {
+        "scopeStatus": "needs_clarification",
+        "aiGenerated": false,
+        "basedOn": {
+          "feasibilityVerdict": "too_vague",
+          "feasibilityScore": 30
+        },
+        "explanation": "The feasibility analysis found the idea too vague to judge, so no scope was defined: doing so now would mean inventing requirements. Answer the questions below, update the project, and run the analysis again.",
+        "clarifyingQuestions": [
+          "What is the total duration of the project in weeks and the expected weekly hours for team members?",
+          "Who are the other team members joining this project?",
+          "What specific machine learning libraries or models do you plan to use for image classification?",
+          "Where do you plan to source the leaf image dataset for training and testing?"
+        ],
+        "suggestedDirection": null,
+        "blockingConcerns": [],
+        "projectObjective": null,
+        "problemStatement": null,
+        "targetUsers": null,
+        "mvpFeatures": null,
+        "stretchFeatures": null,
+        "outOfScope": null,
+        "successCriteria": null,
+        "assumptions": null,
+        "constraints": null,
+        "timeAllocation": null,
+        "feasibilityAlignment": null
+      },
+      "techStack": null,
+      "timeline": null
+    },
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "failedStep": null,
+    "createdAt": "2026-11-29T04:06:32.157Z",
+    "updatedAt": "2026-11-29T04:06:54.904Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b0ba70265c04abec8dca624",
+    "studentId": "6b0a664b727fefc67b91932d",
+    "projectId": "6b0a8072d4eea460f5e09507",
+    "projectTitle": "Plant Disease Detection System",
+    "version": 2,
+    "status": "pending",
+    "inputSnapshot": {
+      "academic": {
+        "department": "3",
+        "semester": 3
+      },
+      "project": {
+        "title": "Plant Disease Detection System",
+        "description": "An AI-powered system that detects plant diseases from leaf images using machine learning and helps farmers identify crop health issues.",
+        "problemStatement": "Farmers often struggle to identify plant diseases at an early stage, leading to crop damage and reduced productivity. This project aims to simplify disease identification and support timely action.",
+        "domain": "AI/ML",
+        "preferredTechnologies": [
+          "Node.js",
+          "MongoDB"
+        ],
+        "expectedOutcomes": "The system should accurately identify plant diseases from uploaded leaf images, provide disease information, and suggest possible preventive measures.",
+        "projectType": "team"
+      },
+      "team": {
+        "members": [
+          {
+            "memberId": "owner",
+            "role": "team lead (project owner)",
+            "hoursPerWeek": 10,
+            "skills": [
+              {
+                "name": "React",
+                "level": "Intermediate"
+              },
+              {
+                "name": "C++",
+                "level": "Beginner"
+              }
+            ],
+            "interests": [],
+            "priorExperience": ""
+          },
+          {
+            "memberId": "m1",
+            "role": "team member",
+            "hoursPerWeek": 5,
+            "skills": [
+              {
+                "name": "React",
+                "level": "Intermediate"
+              },
+              {
+                "name": "MongoDB",
+                "level": "Intermediate"
+              }
+            ]
+          }
+        ],
+        "weeklyCapacityHours": 15,
+        "totalWeeks": 3,
+        "totalCapacityHours": 45,
+        "capacityKnown": true,
+        "planningGaps": [],
+        "skillsKnown": true
+      }
+    },
+    "steps": [
+      {
+        "agent": "feasibility",
+        "status": "completed",
+        "attempts": 1,
+        "invalidOutputs": 0,
+        "startedAt": "2026-11-29T04:16:02.039Z",
+        "completedAt": "2026-11-29T04:16:11.862Z"
+      },
+      {
+        "agent": "scope",
+        "status": "completed",
+        "attempts": 0,
+        "invalidOutputs": 0,
+        "startedAt": "2026-11-29T04:16:11.873Z",
+        "completedAt": "2026-11-29T04:16:11.878Z"
+      },
+      {
+        "agent": "techStack",
+        "status": "pending",
+        "attempts": 0,
+        "invalidOutputs": 0
+      },
+      {
+        "agent": "timeline",
+        "status": "pending",
+        "attempts": 0,
+        "invalidOutputs": 0
+      }
+    ],
+    "outputs": {
+      "feasibility": {
+        "verdict": "not_feasible",
+        "feasibilityScore": 20,
+        "summary": "The team has only 45 total hours across 3 weeks to build an AI-powered plant disease detection system. However, neither team member possesses any machine learning or Python skills, making the core AI requirement completely misaligned with their declared expertise.",
+        "refinedProblemStatement": "Farmers struggle to identify plant diseases early, leading to crop loss; this project aims to build an image-based AI detection and recommendation system.",
+        "reducedMvp": "Even with a reduced MVP, the total lack of machine learning skills within the 3-week window makes training or integrating an ML model unviable. The team would need to completely pivot away from AI to a static database of plant symptoms searchable via Node.js and MongoDB.",
+        "assessment": {
+          "complexityVsSkills": {
+            "rating": "poor_fit",
+            "explanation": "The project requires machine learning for image classification, but the team's declared skills are limited to React, C++, and MongoDB. Neither member has ML experience."
+          },
+          "dataAvailability": {
+            "rating": "unknown",
+            "explanation": "No dataset sources for plant leaf images have been specified in the project description."
+          },
+          "timeConstraints": {
+            "rating": "unrealistic",
+            "explanation": "A total capacity of 45 hours over 3 weeks is far too short to learn machine learning frameworks, source data, train/integrate a model, and build a full-stack application."
+          },
+          "technicalFeasibility": {
+            "rating": "low",
+            "explanation": "Building an AI image classifier without prior ML skills within 45 hours is technically unfeasible."
+          }
+        },
+        "strengths": [
+          "Team members have complementary web development skills in React and MongoDB."
+        ],
+        "concerns": [
+          {
+            "area": "skills",
+            "severity": "high",
+            "description": "Zero team members have machine learning or Python skills required for the core AI functionality.",
+            "mitigation": "Pivot the project to a non-AI informational directory or acquire team members with ML experience."
+          },
+          {
+            "area": "time",
+            "severity": "high",
+            "description": "45 total hours over 3 weeks is extremely restrictive for building a machine learning system from scratch.",
+            "mitigation": "Reduce scope drastically or extend the project timeline."
+          }
+        ],
+        "suggestedChanges": [
+          "Drop the machine learning requirement and replace it with a manual disease lookup directory using MongoDB.",
+          "Utilize Python or pre-built cloud vision APIs if AI must be retained, though skills and time remain severe bottlenecks."
+        ],
+        "clarifyingQuestions": []
+      },
+      "scope": {
+        "scopeStatus": "not_defined",
+        "aiGenerated": false,
+        "basedOn": {
+          "feasibilityVerdict": "not_feasible",
+          "feasibilityScore": 20
+        },
+        "explanation": "The feasibility analysis concluded that this project is not feasible as described, so no implementation scope was defined (a scope would mislead you into planning work the team cannot finish). Feasibility summary: The team has only 45 total hours across 3 weeks to build an AI-powered plant disease detection system. However, neither team member possesses any machine learning or Python skills, making the core AI requirement completely misaligned with their declared expertise.",
+        "clarifyingQuestions": [],
+        "suggestedDirection": "Even with a reduced MVP, the total lack of machine learning skills within the 3-week window makes training or integrating an ML model unviable. The team would need to completely pivot away from AI to a static database of plant symptoms searchable via Node.js and MongoDB.",
+        "blockingConcerns": [
+          {
+            "area": "skills",
+            "description": "Zero team members have machine learning or Python skills required for the core AI functionality."
+          },
+          {
+            "area": "time",
+            "description": "45 total hours over 3 weeks is extremely restrictive for building a machine learning system from scratch."
+          }
+        ],
+        "projectObjective": null,
+        "problemStatement": null,
+        "targetUsers": null,
+        "mvpFeatures": null,
+        "stretchFeatures": null,
+        "outOfScope": null,
+        "successCriteria": null,
+        "assumptions": null,
+        "constraints": null,
+        "timeAllocation": null,
+        "feasibilityAlignment": null
+      },
+      "techStack": null,
+      "timeline": null
+    },
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "failedStep": null,
+    "createdAt": "2026-11-29T04:16:02.032Z",
+    "updatedAt": "2026-11-29T04:16:11.879Z",
+    "__v": 0
+  }
+]

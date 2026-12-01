@@ -1,0 +1,35 @@
+{
+  "name": "pathpilot-server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js",
+    "test": "node --test test/*.test.js",
+    "test:integration": "node --test --test-concurrency=1 test/integration/*.test.js",
+    "create-faculty": "node scripts/createFaculty.js",
+    "db:check": "node scripts/dbCheck.js",
+    "check:ai": "node scripts/checkAi.js",
+    "agents:try": "node scripts/agentTry.js",
+    "scope:try": "node scripts/scopeTry.js",
+    "techstack:try": "node scripts/techStackTry.js",
+    "blueprint:try": "node scripts/blueprintTry.js",
+    "verify:blueprint-env": "node scripts/verifyBlueprintEnvironment.js",
+    "test:blueprint-env": "node --test test/blueprintEnvironment.test.js",
+    "test:blueprint-integration": "node scripts/runBlueprintIntegration.js",
+    "verify:deps": "node scripts/verifyDependencies.js",
+    "diagnose:install": "node scripts/dependencyInstallDiagnostics.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.6",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.4.0",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.5.1"
+  }
+}
