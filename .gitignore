@@ -15,3 +15,5 @@ frontend/dist/
 **/generated/
 *.tmp
 coverage.xml
+
+backend/venv/
